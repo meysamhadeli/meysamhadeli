@@ -101,6 +101,7 @@ I am a Software Architect and Open Source Developer with over 10 years of experi
   Activities
   </strong>
 </p>
-<p align="center">
-  <a href="#" alt="meysam hadeli's github stats"><img src="https://github-readme-stats.vercel.app/api?username=meysamhadeli" /></a>
-</p>
+<div align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=meysamhadeli&show_icons=true&theme=light_github" />
+</div>
+
